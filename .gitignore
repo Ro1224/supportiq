@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/.env
+backend/data/
+backend/eval/results/*.json
+# Node
+node_modules/
+dist/
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
